@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/sitemap.xml

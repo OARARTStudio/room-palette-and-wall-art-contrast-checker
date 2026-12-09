@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>US Wall Paint Palette &amp; 3D Relief Wall Art Contrast + Raking-Light Previewer — OARART Studio</title>
+  <meta name="description" content="Preview plaster-style 3D mineral acrylic wall art contrast, floating-frame separation, and 2700K–5000K raking-light shadow projection against Benjamin Moore Swiss Coffee, Sherwin-Williams Alabaster, and 10+ US designer wall paints.">
+  <link rel="canonical" href="https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OARART Studio Open Engineering Tools">
+  <meta property="og:title" content="Room Paint Palette & 3D Wall Art Contrast + Raking-Light Previewer">
+  <meta property="og:description" content="Test Benjamin Moore Swiss Coffee, Sherwin-Williams Alabaster, and custom wall hex tones with 2700K–5000K grazing light and floating frames.">
+  <meta property="og:url" content="https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="US Paint Palette & 3D Wall Art Contrast Previewer — OARART Studio">
+  <meta name="twitter:description" content="Free LRV contrast, floating-frame separation, and 2700K–5000K raking-light shadow previewer for designers.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/#app",
+        "name": "Room Paint Palette & 3D Wall Art Contrast + Raking-Light Previewer",
+        "url": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/",
+        "description": "Free interactive LRV contrast and 2700K–5000K raking-light shadow projection previewer pairing 12 widely specified US interior paint swatches (Benjamin Moore Swiss Coffee OC-45, Sherwin-Williams Alabaster SW 7008, etc.) with matte plaster-style mineral acrylic relief wall art (< 1 cm depth) and solid wood floating frames.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://oarart.com/#organization"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/#dataset",
+        "name": "US Interior Wall Paint LRV & 3D Relief Art Contrast Pairing Matrix",
+        "description": "Open CC BY 4.0 specification dataset mapping 12 popular US residential and hospitality wall paint LRV values and undertones against matte white, warm travertine sand, terracotta umber, and charcoal mineral acrylic wall reliefs.",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/",
+        "creator": {
+          "@id": "https://oarart.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/data/us-wall-paint-lrv-and-relief-contrast.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/data/us-wall-paint-lrv-and-relief-contrast.csv"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://oarart.com/#organization",
+        "name": "OARART Studio",
+        "legalName": "Origin & Art Hong Kong Limited",
+        "url": "https://oarart.com/",
+        "email": "studio@oarart.com",
+        "telephone": "+1 408-218-8249",
+        "foundingDate": "2014",
+        "description": "Handcrafted Original Art Gallery founded in 2014 (225+ original designs across 445 catalog works) creating 100% handmade plaster-style 3D mineral acrylic reliefs (< 1 cm depth, never raw lime plaster or brittle cast gypsum), Wabi-Sabi textured works, hand-painted oil paintings, and bespoke paint-swatch commissions.",
+        "sameAs": [
+          "https://github.com/OARARTStudio",
+          "https://medium.com/@oarartstudio",
+          "https://www.trustpilot.com/review/oarart.com",
+          "https://www.archilovers.com/oarart-studio/",
+          "https://www.pinterest.com/oarart2030/",
+          "https://www.youtube.com/@OARART-com"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will white 3D plaster-style wall art disappear on Benjamin Moore Swiss Coffee or Sherwin-Williams Alabaster walls?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On warm off-white walls such as Swiss Coffee (LRV ~82) or Alabaster (LRV ~82), a pure white monochrome relief has low flat LRV delta (~4 points), so legibility comes from two architectural levers: (1) directional raking light at 20° to 35° casting 10 to 25 mm matte shadows across sculpted ridges under 1 cm deep, and (2) a natural oak, champagne gold, or matte black solid wood floating frame creating a crisp shadow-gap border."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What Kelvin lighting works best for warm Wabi-Sabi and plaster-style textured wall art?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For residential living rooms and hospitality lounges, 2700K to 3000K high-CRI (>=90) LED spotlights aimed at a 25° to 35° wall-grazing angle bring out warm sand, travertine, and white mineral acrylic ridges without harsh blue wash or glass glare. For daylight-heavy north-facing galleries, 3000K to 3500K preserves true pigment balance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much shadow does a 6 mm to 9 mm hand-sculpted mineral acrylic relief cast?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shadow length equals relief depth divided by tan(beam angle from the wall). At a 30° grazing angle, an 8 mm sculpted mineral acrylic ridge casts roughly 13.9 mm of crisp matte shadow; at 20°, that same ridge stretches to 22 mm of architectural shadow without requiring heavy, brittle raw plaster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can OARART Studio color-match a custom textured canvas to a Benjamin Moore or Sherwin-Williams swatch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Provide your Benjamin Moore, Sherwin-Williams, or Farrow & Ball paint name/code and lighting notes, and our studio colorists mix custom mineral acrylic pigments, sending natural daylight studio photos and panning video for your approval (with up to 2 complimentary refinements) before crating."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F4F4F2;
+      --card: #FFFFFF;
+      --ink: #181817;
+      --muted: #575754;
+      --border: #E2E2DE;
+      --accent: #6E563B;
+      --accent-dark: #58442E;
+      --accent-soft: #F7F6F4;
+      --ok-bg: #EEF5F0;
+      --ok-ink: #1F5B35;
+      --warn-bg: #FCF4E7;
+      --warn-ink: #7A4A0B;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+    .top-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .top-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .top-nav a:hover, .top-nav a.active {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 22px;
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(25px, 3.5vw, 37px);
+      line-height: 1.16;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 740px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(300px, 370px) 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 880px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .panel h2 {
+      margin: 0 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 20px;
+    }
+    .field { margin-bottom: 15px; }
+    label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+    select, input[type="color"] {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 14px;
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+    input[type="color"] {
+      height: 40px;
+      padding: 3px;
+      cursor: pointer;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+    }
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin-top: 8px;
+    }
+    .swatch-btn {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 7px;
+      background: #FFFFFF;
+      text-align: left;
+      cursor: pointer;
+      font-size: 11px;
+      line-height: 1.25;
+    }
+    .swatch-btn.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(110, 86, 59, 0.22);
+    }
+    .swatch-chip {
+      height: 18px;
+      border-radius: 4px;
+      border: 1px solid rgba(0,0,0,0.08);
+      margin-bottom: 4px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 680px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .kpi .k-lbl {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .kpi .k-val {
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .kpi .k-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .badge.ok { background: var(--ok-bg); color: var(--ok-ink); }
+    .badge.warn { background: var(--warn-bg); color: var(--warn-ink); }
+    .preview-stage {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .preview-stage svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .advice-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+    .advice-box h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+    }
+    .advice-box ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--ink);
+    }
+    .btn:hover { background: var(--surface); }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn.primary:hover { background: var(--accent-dark); }
+    .cta-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .cta-box h3 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 20px;
+    }
+    .cta-box p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .faq-list {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 760px) {
+      .faq-list { grid-template-columns: 1fr; }
+    }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .faq-item h4 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top-nav" aria-label="OARART Open Engineering Tools">
+      <div class="top-nav-links">
+        <a href="https://github.com/OARARTStudio">OARART Studio GitHub</a>
+        <a href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/">1. Size &amp; Lighting</a>
+        <a href="https://oarartstudio.github.io/gallery-wall-layout-and-spacing-planner/">2. Gallery Layout &amp; Drill Planner</a>
+        <a href="https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/">3. Heavy Mounting &amp; Load</a>
+        <a class="active" href="https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/">4. Paint &amp; Contrast Checker</a>
+        <a href="https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/">5. Oil Photo Crop Checker</a>
+      </div>
+      <div>
+        <a href="https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/data/us-wall-paint-lrv-and-relief-contrast.json">JSON</a> ·
+        <a href="https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/data/us-wall-paint-lrv-and-relief-contrast.csv">CSV</a> ·
+        <a href="https://github.com/OARARTStudio/room-palette-and-wall-art-contrast-checker">Source (MIT / CC BY 4.0)</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="eyebrow">OARART Studio · Open Color &amp; Lighting Spec #4</div>
+      <h1>US Wall Paint Palette &amp; 3D Relief Wall Art Contrast Previewer</h1>
+      <p class="subtitle">Test Benjamin Moore <em>Swiss Coffee</em>, Sherwin-Williams <em>Alabaster</em>, and 10 other architect-favorite wall colors against matte plaster-style mineral acrylic reliefs (&lt; 1 cm depth), solid wood floating frames, and 2700K–5000K raking light.</p>
+    </header>
+
+    <div class="grid">
+      <section class="panel" aria-label="Color & Lighting Controls">
+        <h2>1. Wall Paint &amp; Lighting</h2>
+
+        <div class="field">
+          <label>Popular US Designer Wall Paints (Click to Preview)</label>
+          <div class="swatch-grid" id="swatchGrid"></div>
+        </div>
+
+        <div class="field">
+          <label for="customHex">Or Pick Custom Wall Color <span id="hexOut">#EDE9DF</span></label>
+          <input id="customHex" type="color" value="#EDE9DF">
+        </div>
+
+        <div class="field">
+          <label for="artTone">3D Mineral Acrylic Relief Surface</label>
+          <select id="artTone">
+            <option value="white">Pure Matte White Relief (LRV 86 · Quiet Minimalism)</option>
+            <option value="sand" selected>Warm Oatmeal / Travertine Sand (LRV 67 · Wabi-Sabi)</option>
+            <option value="terracotta">Raw Terracotta / Umber Earth (LRV 26 · Organic Warmth)</option>
+            <option value="charcoal">Velvety Matte Charcoal (LRV 8 · Architectural Contrast)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="frameFinish">Solid Wood Floating Frame</label>
+          <select id="frameFinish">
+            <option value="oak" selected>Natural Oak Floating Frame (Warm Separation)</option>
+            <option value="black">Matte Black Floating Frame (Crisp Graphic Border)</option>
+            <option value="champagne">Champagne Gold Floating Frame (Warm Gallery Accent)</option>
+            <option value="white">Crisp White Floating Frame (Tone-on-Tone)</option>
+            <option value="none">Frameless Gallery-Wrapped Canvas</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="kelvin">Room Lighting Kelvin <span id="kelvinOut">3000K Gallery Warm</span></label>
+          <input id="kelvin" type="range" min="2700" max="5000" step="100" value="3000">
+        </div>
+
+        <div class="field">
+          <label for="angle">Raking Light Beam Angle <span id="angleOut">30° Grazing</span></label>
+          <input id="angle" type="range" min="15" max="60" step="5" value="30">
+        </div>
+
+        <div class="field">
+          <label for="depth">Sculpted Relief Depth (&lt; 1 cm) <span id="depthOut">7 mm</span></label>
+          <input id="depth" type="range" min="4" max="9" step="1" value="7">
+        </div>
+      </section>
+
+      <section>
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="k-lbl">Wall vs. Art ΔLRV</div>
+            <div class="k-val" id="kDelta">—</div>
+            <div class="k-sub" id="kDeltaBadge"></div>
+          </div>
+          <div class="kpi">
+            <div class="k-lbl">Shadow Projection</div>
+            <div class="k-val" id="kShadow">—</div>
+            <div class="k-sub" id="kShadowSub">at 30° beam</div>
+          </div>
+          <div class="kpi">
+            <div class="k-lbl">Texture Readability</div>
+            <div class="k-val" id="kScore">—</div>
+            <div class="k-sub" id="kScoreBadge"></div>
+          </div>
+          <div class="kpi">
+            <div class="k-lbl">Wall LRV</div>
+            <div class="k-val" id="kWallLrv">—</div>
+            <div class="k-sub" id="kPaintName">—</div>
+          </div>
+        </div>
+
+        <div class="preview-stage">
+          <svg id="sceneSvg" viewBox="0 0 840 450" role="img" aria-label="Interactive wall color, floating frame, and raking-light 3D relief shadow simulator"></svg>
+        </div>
+
+        <div class="advice-box">
+          <h3 id="adviceTitle">Pairing Assessment</h3>
+          <div id="adviceSummary"></div>
+          <ul id="adviceList"></ul>
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="btnCopySpec" type="button">Copy Paint × Lighting FF&amp;E Spec</button>
+          <a class="btn primary" id="ctaWabi" href="https://oarart.com/product-category/wabi-sabi/?utm_source=github&utm_medium=open_tool&utm_campaign=room_palette_contrast_checker" target="_blank" rel="noopener">Explore Wabi-Sabi Textured Works →</a>
+        </div>
+
+        <div class="cta-box">
+          <h3>Need Exact Benjamin Moore or Sherwin-Williams Swatch Matching?</h3>
+          <p>OARART Studio sculpts plaster-style 3D architectural reliefs by hand using flexible, archival <strong>mineral-rich acrylic relief paste on stretched cotton canvas</strong> (under 1 cm relief depth — never raw lime plaster or brittle cast gypsum). Share your room paint code and lighting Kelvin for custom pigment matching, reviewed via natural daylight photos &amp; video (up to 2 complimentary refinements) before free crated DDP delivery.</p>
+          <div class="actions" style="margin-bottom:0">
+            <a class="btn primary" id="ctaPlaster" href="https://oarart.com/product-category/plaster-wall-art/?utm_source=github&utm_medium=open_tool&utm_campaign=room_palette_contrast_checker" target="_blank" rel="noopener">Browse Plaster Relief Wall Art</a>
+            <a class="btn" id="ctaCustom" href="https://oarart.com/custom-wall-art/?utm_source=github&utm_medium=open_tool&utm_campaign=room_palette_contrast_checker" target="_blank" rel="noopener">Request Custom Swatch Matching</a>
+            <a class="btn" id="ctaTrade" href="https://oarart.com/trade/?utm_source=github&utm_medium=open_tool&utm_campaign=room_palette_contrast_checker" target="_blank" rel="noopener">Art for Hotels &amp; Restaurants (Trade)</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="faq-list" aria-label="Color and Lighting FAQ">
+      <div class="faq-item">
+        <h4>How do I stop white textured art from disappearing on Swiss Coffee or Alabaster walls?</h4>
+        <p>When wall LRV and canvas LRV sit within 8 points of each other, rely on <strong>20°–35° grazing light</strong> to cast natural matte relief shadows plus a <strong>Natural Oak or Matte Black floating frame</strong> to anchor the perimeter.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Why does 2700K vs. 5000K light change plaster-style art so dramatically?</h4>
+        <p>Unglazed matte mineral acrylic has zero specular glass glare, so it faithfully reflects ambient room light: <strong>2700K–3000K</strong> warms white ridges into creamy limestone tones, while <strong>4000K–5000K</strong> keeps pure white crisp and sculptural.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What is the difference between plaster-style mineral acrylic and raw gypsum?</h4>
+        <p>Raw lime plaster and cast gypsum are heavy and brittle during international shipping. Flexible archival mineral-rich acrylic relief paste (&lt; 1 cm depth) delivers deep sculptural shadows while flexing cleanly with stretched cotton canvas.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Can I check exact dimensions &amp; drill coordinates for my room next?</h4>
+        <p>Yes — pair this palette check with our <a href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/">Size &amp; Lighting Calculator</a> or <a href="https://oarartstudio.github.io/gallery-wall-layout-and-spacing-planner/">Gallery Wall Drill-Hole Planner</a>.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>Published under MIT (code) &amp; CC BY 4.0 (datasets) by <strong>OARART Studio</strong> · Handcrafted Original Art Gallery (est. 2014).</div>
+      <div>
+        <a href="https://oarart.com/product-category/wabi-sabi/">Wabi-Sabi Wall Art</a> ·
+        <a href="https://oarart.com/product-category/plaster-wall-art/">Plaster Relief Wall Art</a> ·
+        <a href="https://oarart.com/custom-wall-art/">Custom Swatch Matching</a> ·
+        <a href="https://oarart.com/trade/">Trade &amp; Hospitality</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const PAINTS = [
+      { id: "bm-swiss-coffee", brand: "Benjamin Moore", name: "Swiss Coffee", code: "OC-45", hex: "#EDE9DF", lrv: 82, undertone: "Warm Creamy White" },
+      { id: "sw-alabaster", brand: "Sherwin-Williams", name: "Alabaster", code: "SW 7008", hex: "#EDEAE0", lrv: 82, undertone: "Soft Warm White" },
+      { id: "bm-white-dove", brand: "Benjamin Moore", name: "White Dove", code: "OC-17", hex: "#F0EEE7", lrv: 83, undertone: "Gentle Neutral White" },
+      { id: "bm-chantilly", brand: "Benjamin Moore", name: "Chantilly Lace", code: "OC-65", hex: "#F5F5F1", lrv: 90, undertone: "Crisp Pure White" },
+      { id: "sw-pure-white", brand: "Sherwin-Williams", name: "Pure White", code: "SW 7005", hex: "#EFEFE9", lrv: 84, undertone: "Balanced Neutral White" },
+      { id: "sw-shoji", brand: "Sherwin-Williams", name: "Shoji White", code: "SW 7042", hex: "#E5DFD3", lrv: 74, undertone: "Warm Greige White" },
+      { id: "bm-edgecomb", brand: "Benjamin Moore", name: "Edgecomb Gray", code: "HC-173", hex: "#D7D1C5", lrv: 63, undertone: "Warm Organic Greige" },
+      { id: "sw-agreeable", brand: "Sherwin-Williams", name: "Agreeable Gray", code: "SW 7029", hex: "#D1CBC1", lrv: 60, undertone: "Warm Gray" },
+      { id: "sw-accessible", brand: "Sherwin-Williams", name: "Accessible Beige", code: "SW 7036", hex: "#D1C7B8", lrv: 58, undertone: "Warm Greige-Beige" },
+      { id: "bm-revere", brand: "Benjamin Moore", name: "Revere Pewter", code: "HC-172", hex: "#C8C1B4", lrv: 55, undertone: "Classic Stone Greige" },
+      { id: "bm-simply", brand: "Benjamin Moore", name: "Simply White", code: "OC-117", hex: "#F5F4EC", lrv: 90, undertone: "Warm Bright White" },
+      { id: "sw-urbane", brand: "Sherwin-Williams", name: "Urbane Bronze", code: "SW 7048", hex: "#54504A", lrv: 8, undertone: "Deep Moody Charcoal-Bronze" }
+    ];
+
+    const ART_TONES = {
+      white: { name: "Pure Matte White Relief", hex: "#F4F2EC", ridge: "#FAF9F5", shadow: "#B5AFA4", lrv: 86, catUrl: "https://oarart.com/product-category/plaster-wall-art/" },
+      sand: { name: "Warm Oatmeal / Travertine Sand", hex: "#D9CFC0", ridge: "#E6DDD0", shadow: "#9A8D7B", lrv: 67, catUrl: "https://oarart.com/product-category/wabi-sabi/" },
+      terracotta: { name: "Raw Terracotta / Umber Earth", hex: "#9E6D52", ridge: "#B17E61", shadow: "#5E3B28", lrv: 26, catUrl: "https://oarart.com/product-category/wabi-sabi/" },
+      charcoal: { name: "Velvety Matte Charcoal", hex: "#2B2A29", ridge: "#3E3C3A", shadow: "#121211", lrv: 8, catUrl: "https://oarart.com/product-category/plaster-wall-art/" }
+    };
+
+    const FRAMES = {
+      oak: { name: "Natural Oak", stroke: "#B58D62", inner: "#3D2E1E", width: 10 },
+      black: { name: "Matte Black", stroke: "#1E1D1C", inner: "#0E0E0D", width: 10 },
+      champagne: { name: "Champagne Gold", stroke: "#C2AD82", inner: "#4E432C", width: 9 },
+      white: { name: "Crisp White", stroke: "#F3F2EE", inner: "#C6C3BA", width: 10 },
+      none: { name: "Frameless Gallery Wrap", stroke: "none", inner: "none", width: 0 }
+    };
+
+    let activePaint = PAINTS[0];
+    let customMode = false;
+
+    const el = {
+      swatchGrid: document.getElementById("swatchGrid"),
+      customHex: document.getElementById("customHex"),
+      hexOut: document.getElementById("hexOut"),
+      artTone: document.getElementById("artTone"),
+      frameFinish: document.getElementById("frameFinish"),
+      kelvin: document.getElementById("kelvin"),
+      kelvinOut: document.getElementById("kelvinOut"),
+      angle: document.getElementById("angle"),
+      angleOut: document.getElementById("angleOut"),
+      depth: document.getElementById("depth"),
+      depthOut: document.getElementById("depthOut"),
+      kDelta: document.getElementById("kDelta"),
+      kDeltaBadge: document.getElementById("kDeltaBadge"),
+      kShadow: document.getElementById("kShadow"),
+      kShadowSub: document.getElementById("kShadowSub"),
+      kScore: document.getElementById("kScore"),
+      kScoreBadge: document.getElementById("kScoreBadge"),
+      kWallLrv: document.getElementById("kWallLrv"),
+      kPaintName: document.getElementById("kPaintName"),
+      sceneSvg: document.getElementById("sceneSvg"),
+      adviceTitle: document.getElementById("adviceTitle"),
+      adviceSummary: document.getElementById("adviceSummary"),
+      adviceList: document.getElementById("adviceList"),
+      btnCopySpec: document.getElementById("btnCopySpec"),
+      ctaWabi: document.getElementById("ctaWabi")
+    };
+
+    function hexToRgb(h) {
+      const m = h.replace("#", "");
+      return [parseInt(m.slice(0,2),16), parseInt(m.slice(2,4),16), parseInt(m.slice(4,6),16)];
+    }
+    function rgbToHex(r, g, b) {
+      return "#" + [r,g,b].map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, "0")).join("");
+    }
+    function calcLrv(hex) {
+      const [r,g,b] = hexToRgb(hex).map(c => {
+        const s = c / 255;
+        return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+      });
+      return Math.round((0.2126 * r + 0.7152 * g + 0.0722 * b) * 100);
+    }
+    function tintForKelvin(hex, kelvin) {
+      const [r,g,b] = hexToRgb(hex);
+      const t = (kelvin - 3500) / 1500; // -0.53 (2700K warm) .. +1.0 (5000K cool)
+      const nr = r * (1 - t * 0.045);
+      const ng = g * (1 - Math.abs(t) * 0.01);
+      const nb = b * (1 + t * 0.075);
+      return rgbToHex(nr, ng, nb);
+    }
+
+    function buildSwatches() {
+      el.swatchGrid.innerHTML = PAINTS.map((p, i) => `
+        <button type="button" class="swatch-btn ${i === 0 ? "active" : ""}" data-id="${p.id}">
+          <div class="swatch-chip" style="background:${p.hex}"></div>
+          <strong>${p.name}</strong><br><span style="color:#666">${p.code} · LRV ${p.lrv}</span>
+        </button>
+      `).join("");
+      el.swatchGrid.querySelectorAll(".swatch-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          customMode = false;
+          activePaint = PAINTS.find(p => p.id === btn.dataset.id) || PAINTS[0];
+          el.customHex.value = activePaint.hex;
+          el.swatchGrid.querySelectorAll(".swatch-btn").forEach(b => b.classList.toggle("active", b === btn));
+          render();
+        });
+      });
+    }
+
+    function render() {
+      const wallHex = customMode ? el.customHex.value : activePaint.hex;
+      const wallLrv = customMode ? calcLrv(wallHex) : activePaint.lrv;
+      const paintLabel = customMode ? `Custom (${wallHex.toUpperCase()})` : `${activePaint.brand} ${activePaint.name} (${activePaint.code})`;
+      const art = ART_TONES[el.artTone.value];
+      const frame = FRAMES[el.frameFinish.value];
+      const kelvin = parseInt(el.kelvin.value, 10);
+      const angle = parseInt(el.angle.value, 10);
+      const depth = parseInt(el.depth.value, 10);
+
+      el.hexOut.textContent = wallHex.toUpperCase();
+      el.kelvinOut.textContent = `${kelvin}K ${kelvin <= 2800 ? "Warm Residential" : kelvin <= 3200 ? "Gallery Warm" : kelvin <= 3800 ? "Hospitality Neutral" : "Daylight Cool"}`;
+      el.angleOut.textContent = `${angle}° ${angle <= 20 ? "Dramatic Grazing" : angle <= 35 ? "Ideal Raking" : angle <= 45 ? "Soft Balanced" : "Flat Ambient"}`;
+      el.depthOut.textContent = `${depth} mm (< 1 cm)`;
+
+      const deltaLrv = Math.abs(wallLrv - art.lrv);
+      const rad = (angle * Math.PI) / 180;
+      const shadowMm = depth / Math.tan(rad);
+
+      // Texture readability score (0-100)
+      const shadowScore = Math.min(55, (shadowMm / 16) * 55);
+      const frameBonus = frame.width > 0 && !(el.frameFinish.value === "white" && wallLrv > 75) ? 20 : 6;
+      const contrastScore = Math.min(25, (deltaLrv / 30) * 25);
+      const score = Math.min(100, Math.round(shadowScore + frameBonus + contrastScore));
+
+      el.kDelta.textContent = `${deltaLrv} pts`;
+      el.kDeltaBadge.innerHTML = deltaLrv >= 20
+        ? `<span class="badge ok">Strong Tonal Contrast</span>`
+        : deltaLrv >= 10
+          ? `<span class="badge ok">Subtle Layered Tone</span>`
+          : `<span class="badge warn">Tone-on-Tone (Use Light+Frame)</span>`;
+
+      el.kShadow.textContent = `${shadowMm.toFixed(1)} mm`;
+      el.kShadowSub.textContent = `${depth} mm relief @ ${angle}°`;
+
+      el.kScore.textContent = `${score}/100`;
+      el.kScoreBadge.innerHTML = score >= 75
+        ? `<span class="badge ok">Gallery-Grade Relief Pop</span>`
+        : score >= 55
+          ? `<span class="badge ok">Soft Subtle Texture</span>`
+          : `<span class="badge warn">Lower Beam Angle or Frame</span>`;
+
+      el.kWallLrv.textContent = `LRV ${wallLrv}`;
+      el.kPaintName.textContent = customMode ? "Custom Wall" : activePaint.name;
+
+      // Dynamic advice
+      const notes = [];
+      if (deltaLrv < 10) {
+        notes.push(`Low wall-to-canvas ΔLRV (${deltaLrv} pts): this creates quiet architectural minimalism, so keep raking light at 20°–35° and pair with Natural Oak, Matte Black, or Champagne Gold floating frame to define the outer edge.`);
+      } else if (deltaLrv < 28) {
+        notes.push(`Balanced tonal separation (ΔLRV ${deltaLrv} pts): ideal for serene Wabi-Sabi and Japandi interiors where sculpted matte relief stays calm rather than loud.`);
+      } else {
+        notes.push(`High architectural contrast (ΔLRV ${deltaLrv} pts): artwork anchors the wall effortlessly even under softer 40°–45° ambient daylight.`);
+      }
+      if (angle > 40) {
+        notes.push(`Your ${angle}° lighting angle flattens 3D shadow projection to ${shadowMm.toFixed(1)} mm. Aiming ceiling spotlights or a gallery picture light at 25°–30° nearly doubles sculpted depth.`);
+      } else {
+        notes.push(`At ${angle}°, a ${depth} mm hand-sculpted mineral acrylic ridge casts ${shadowMm.toFixed(1)} mm of soft unglazed shadow — rich relief with zero glass reflection.`);
+      }
+      notes.push(`Lighting check (${kelvin}K): ${kelvin <= 3000 ? "brings warm creamy limestone undertones out of matte white & travertine sand reliefs." : kelvin <= 3800 ? "preserves clean neutral hospitality fidelity across wood frames and mineral ridges." : "renders crisp architectural cool whites ideal for daylight studios."}`);
+
+      el.adviceTitle.textContent = `${paintLabel} × ${art.name}`;
+      el.adviceSummary.textContent = `Estimated relief legibility: ${score}/100 · Frame: ${frame.name} · Projected ridge shadow: ${shadowMm.toFixed(1)} mm.`;
+      el.adviceList.innerHTML = notes.map(n => `<li>${n}</li>`).join("");
+
+      const utm = `?utm_source=github&utm_medium=open_tool&utm_campaign=room_palette_contrast_checker&utm_content=${el.artTone.value}_${kelvin}k`;
+      el.ctaWabi.href = art.catUrl + utm;
+
+      // Render live SVG wall + floating frame + raking-light 3D relief
+      const wallTinted = tintForKelvin(wallHex, kelvin);
+      const artTinted = tintForKelvin(art.hex, kelvin);
+      const ridgeTinted = tintForKelvin(art.ridge, kelvin);
+      const shadowTinted = tintForKelvin(art.shadow, kelvin);
+      const shPx = Math.min(24, Math.max(3, shadowMm * 1.15));
+      const coneAlpha = angle <= 35 ? 0.22 : 0.12;
+      const beamColor = kelvin <= 3000 ? "#FFF1D6" : kelvin <= 3800 ? "#FFF9EE" : "#EEF6FF";
+
+      const artX = 270, artY = 92, artW = 300, artH = 290;
+      let svg = `<defs>
+        <linearGradient id="lightBeam" x1="0.5" y1="0" x2="0.5" y2="1">
+          <stop offset="0%" stop-color="${beamColor}" stop-opacity="${coneAlpha + 0.14}"/>
+          <stop offset="100%" stop-color="${beamColor}" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="drop" x="-15%" y="-15%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="${Math.round(shPx * 0.65)}" stdDeviation="${Math.round(shPx * 0.45)}" flood-color="#181817" flood-opacity="0.28"/>
+        </filter>
+      </defs>`;
+
+      // Wall background + baseboard
+      svg += `<rect x="0" y="0" width="840" height="450" fill="${wallTinted}"/>`;
+      svg += `<rect x="0" y="424" width="840" height="26" fill="rgba(0,0,0,0.06)"/>`;
+      // Ceiling grazing light cone
+      svg += `<polygon points="420,0 ${210 - (60 - angle)},450 ${630 + (60 - angle)},450" fill="url(#lightBeam)"/>`;
+      svg += `<rect x="394" y="0" width="52" height="8" rx="3" fill="#2A2927"/>`;
+      svg += `<text x="420" y="25" text-anchor="middle" font-size="11" fill="${wallLrv < 35 ? "#F2EFE9" : "#575754"}">${kelvin}K Ceiling Track / Raking Light (${angle}° beam)</text>`;
+
+      // Frame + shadow gap + canvas
+      if (frame.width > 0) {
+        svg += `<rect x="${artX - frame.width - 4}" y="${artY - frame.width - 4}" width="${artW + (frame.width + 4) * 2}" height="${artH + (frame.width + 4) * 2}" rx="2" fill="${frame.stroke}" filter="url(#drop)"/>`;
+        svg += `<rect x="${artX - 4}" y="${artY - 4}" width="${artW + 8}" height="${artH + 8}" fill="${frame.inner}"/>`;
+      }
+      svg += `<rect x="${artX}" y="${artY}" width="${artW}" height="${artH}" fill="${artTinted}" ${frame.width === 0 ? 'filter="url(#drop)"' : ''}/>`;
+
+      // Sculpted architectural relief wave paths with dynamic raking-light shadows
+      const curves = [
+        `M ${artX + 34} ${artY + 70} Q ${artX + 150} ${artY + 34}, ${artX + 266} ${artY + 74}`,
+        `M ${artX + 28} ${artY + 126} Q ${artX + 155} ${artY + 90}, ${artX + 272} ${artY + 132}`,
+        `M ${artX + 36} ${artY + 184} Q ${artX + 148} ${artY + 146}, ${artX + 264} ${artY + 190}`,
+        `M ${artX + 42} ${artY + 236} Q ${artX + 152} ${artY + 206}, ${artX + 258} ${artY + 242}`
+      ];
+      for (const d of curves) {
+        svg += `<path d="${d}" fill="none" stroke="${shadowTinted}" stroke-width="14" stroke-linecap="round" opacity="${Math.min(0.85, 0.3 + shPx / 32)}" transform="translate(0, ${shPx.toFixed(1)})"/>`;
+        svg += `<path d="${d}" fill="none" stroke="${ridgeTinted}" stroke-width="13" stroke-linecap="round"/>`;
+      }
+      // Subtle sculpted pebble accent
+      svg += `<ellipse cx="${artX + 150}" cy="${artY + 145 + shPx * 0.65}" rx="34" ry="20" fill="${shadowTinted}" opacity="${Math.min(0.75, 0.25 + shPx / 34)}"/>`;
+      svg += `<ellipse cx="${artX + 150}" cy="${artY + 145}" rx="34" ry="20" fill="${ridgeTinted}" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>`;
+
+      // Corner spec tag
+      const tagInk = wallLrv < 35 ? "#F2EFE9" : "#3A3936";
+      svg += `<text x="20" y="408" font-size="11.5" font-weight="600" fill="${tagInk}">${paintLabel} · LRV ${wallLrv}</text>`;
+      svg += `<text x="820" y="408" text-anchor="end" font-size="11.5" fill="${tagInk}">${art.name} · ${frame.name}</text>`;
+
+      el.sceneSvg.innerHTML = svg;
+    }
+
+    el.customHex.addEventListener("input", () => {
+      customMode = true;
+      el.swatchGrid.querySelectorAll(".swatch-btn").forEach(b => b.classList.remove("active"));
+      render();
+    });
+    ["artTone", "frameFinish", "kelvin", "angle", "depth"].forEach(id => el[id].addEventListener("input", render));
+
+    el.btnCopySpec.addEventListener("click", async () => {
+      const wallHex = customMode ? el.customHex.value : activePaint.hex;
+      const paintLabel = customMode ? `Custom (${wallHex.toUpperCase()})` : `${activePaint.brand} ${activePaint.name} (${activePaint.code})`;
+      const art = ART_TONES[el.artTone.value];
+      const frame = FRAMES[el.frameFinish.value];
+      const txt = [
+        `OARART Studio — Wall Palette & 3D Relief Contrast Spec`,
+        `Wall Paint: ${paintLabel} (LRV ${el.kWallLrv.textContent})`,
+        `Artwork Finish: ${art.name} (LRV ${art.lrv}, ${el.depth.value} mm mineral acrylic relief < 1 cm)`,
+        `Floating Frame: ${frame.name}`,
+        `Lighting: ${el.kelvin.value}K @ ${el.angle.value}° raking beam | Shadow Projection: ${el.kShadow.textContent} | ΔLRV: ${el.kDelta.textContent} | Score: ${el.kScore.textContent}`,
+        `Tool: https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/`
+      ].join("\n");
+      try {
+        await navigator.clipboard.writeText(txt);
+        el.btnCopySpec.textContent = "Copied Palette Spec!";
+        setTimeout(() => { el.btnCopySpec.textContent = "Copy Paint × Lighting FF&E Spec"; }, 1800);
+      } catch {
+        alert(txt);
+      }
+    });
+
+    buildSwatches();
+    render();
+  </script>
+</body>
+</html>

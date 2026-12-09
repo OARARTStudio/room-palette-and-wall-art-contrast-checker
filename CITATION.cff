@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "US Wall Paint Palette & 3D Relief Wall Art Contrast + Raking-Light Previewer"
+message: "If you reference this LRV wall-paint pairing matrix or 2700K-5000K raking-light shadow previewer in an interior design course, LibGuide, or FF&E specification, please cite it using this metadata."
+type: software
+authors:
+  - name: "OARART Studio"
+    website: "https://oarart.com/"
+    city: "Shenzhen"
+    country: "CN"
+repository-code: "https://github.com/OARARTStudio/room-palette-and-wall-art-contrast-checker"
+url: "https://oarartstudio.github.io/room-palette-and-wall-art-contrast-checker/"
+abstract: "Open-licensed (MIT / CC BY 4.0) interior wall color LRV contrast and 2700K-5000K raking-light 3D relief shadow simulator covering 12 popular Benjamin Moore and Sherwin-Williams paints paired with unglazed matte mineral acrylic wall art."
+keywords:
+  - "LRV contrast"
+  - "interior paint palette"
+  - "raking light shadow"
+  - "3D textured wall art"
+  - "Wabi-Sabi interiors"
+  - "open dataset"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-09"

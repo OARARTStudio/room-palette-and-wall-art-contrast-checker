@@ -1,0 +1,23 @@
+{
+  "dataset_title": "US Interior Wall Paint LRV & 3D Relief Art Contrast Pairing Matrix",
+  "publisher": "OARART Studio",
+  "website": "https://oarart.com/product-category/wabi-sabi/",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "relief_medium": "Hand-sculpted mineral-rich acrylic relief paste on stretched cotton canvas (< 1 cm depth, unglazed matte finish)",
+  "paints": [
+    { "brand": "Benjamin Moore", "name": "Swiss Coffee", "code": "OC-45", "hex": "#EDE9DF", "lrv": 82, "undertone": "Warm Creamy White", "recommended_art_tone": "Warm Oatmeal Sand or White + Natural Oak Frame", "ideal_kelvin": "2700K-3000K" },
+    { "brand": "Sherwin-Williams", "name": "Alabaster", "code": "SW 7008", "hex": "#EDEAE0", "lrv": 82, "undertone": "Soft Warm White", "recommended_art_tone": "Warm Oatmeal Sand or White + Natural Oak Frame", "ideal_kelvin": "2700K-3000K" },
+    { "brand": "Benjamin Moore", "name": "White Dove", "code": "OC-17", "hex": "#F0EEE7", "lrv": 83, "undertone": "Gentle Neutral White", "recommended_art_tone": "Warm Sand / Raw Terracotta / White + Black Frame", "ideal_kelvin": "3000K" },
+    { "brand": "Benjamin Moore", "name": "Chantilly Lace", "code": "OC-65", "hex": "#F5F5F1", "lrv": 90, "undertone": "Crisp Pure White", "recommended_art_tone": "Travertine Sand or Charcoal + Natural Oak/Black Frame", "ideal_kelvin": "3000K-3500K" },
+    { "brand": "Sherwin-Williams", "name": "Pure White", "code": "SW 7005", "hex": "#EFEFE9", "lrv": 84, "undertone": "Balanced Neutral White", "recommended_art_tone": "Warm Sand or Pure Matte White @ 25-30 deg grazing", "ideal_kelvin": "3000K" },
+    { "brand": "Sherwin-Williams", "name": "Shoji White", "code": "SW 7042", "hex": "#E5DFD3", "lrv": 74, "undertone": "Warm Greige White", "recommended_art_tone": "Pure Matte White or Raw Terracotta + Oak Frame", "ideal_kelvin": "2700K-3000K" },
+    { "brand": "Benjamin Moore", "name": "Edgecomb Gray", "code": "HC-173", "hex": "#D7D1C5", "lrv": 63, "undertone": "Warm Organic Greige", "recommended_art_tone": "Pure Matte White Relief (delta LRV 23)", "ideal_kelvin": "3000K" },
+    { "brand": "Sherwin-Williams", "name": "Agreeable Gray", "code": "SW 7029", "hex": "#D1CBC1", "lrv": 60, "undertone": "Warm Gray", "recommended_art_tone": "Pure Matte White or Charcoal Relief", "ideal_kelvin": "3000K" },
+    { "brand": "Sherwin-Williams", "name": "Accessible Beige", "code": "SW 7036", "hex": "#D1C7B8", "lrv": 58, "undertone": "Warm Greige-Beige", "recommended_art_tone": "Pure Matte White or Raw Terracotta Relief", "ideal_kelvin": "2700K-3000K" },
+    { "brand": "Benjamin Moore", "name": "Revere Pewter", "code": "HC-172", "hex": "#C8C1B4", "lrv": 55, "undertone": "Classic Stone Greige", "recommended_art_tone": "Pure Matte White Relief (delta LRV 31)", "ideal_kelvin": "3000K" },
+    { "brand": "Benjamin Moore", "name": "Simply White", "code": "OC-117", "hex": "#F5F4EC", "lrv": 90, "undertone": "Warm Bright White", "recommended_art_tone": "Warm Oatmeal Sand or Terracotta + Oak Frame", "ideal_kelvin": "2700K-3000K" },
+    { "brand": "Sherwin-Williams", "name": "Urbane Bronze", "code": "SW 7048", "hex": "#54504A", "lrv": 8, "undertone": "Deep Moody Charcoal-Bronze", "recommended_art_tone": "Pure Matte White or Warm Sand Relief (delta LRV 59-78)", "ideal_kelvin": "2700K-3000K" }
+  ]
+}
